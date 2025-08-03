@@ -1,0 +1,43 @@
+pydantic
+python-dotenv
+langchain
+langchain-openai
+langchain-groq
+langchain-core
+langchain-community
+pypdf
+bs4
+arxiv
+pymupdf
+wikipedia
+langchain_google_genai
+langchain_huggingface
+faiss-cpu
+langchain_pinecone
+youtube_search
+langgraph
+chromadb
+langchain-chroma
+duckduckgo-search
+yfinance
+google-search-results
+langchain-experimental
+autogen-agentchat
+autogen-core
+autogen-ext
+pyautogen
+#pip install -U "autogen-ext[langchain]
+#pip install -U "autogen-agentchat" "autogen-ext[http-tool]"
+
+tiktoken
+
+
+
+#   conda create -p venv python==3.13
+# To activate this environment, use
+#
+#     $ conda activate W:\anaconda\18-5-25\venv
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
